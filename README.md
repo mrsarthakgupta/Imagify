@@ -1,201 +1,174 @@
+# ✨ Imagify - AI Transforming Your Images Magically ✨
+
 <div align="center">
 
 <img src="client/public/favicon.svg" alt="Imagify Logo" width="180"/>
 
-# ✨ Imagify - AI Transforming Your Images Magically ✨
+> 🎨 Where Creativity Meets Technology
 
-> 🎨 Where Creativity Meet Technology
+[![React](https://img.shields.io/badge/React-19.0.0-61DAFB?style=for-the-badge\&logo=react\&logoColor=white\&labelColor=20232A)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=for-the-badge\&logo=vite\&logoColor=white\&labelColor=20232A)](https://vitejs.dev/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0.15-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white\&labelColor=20232A)](https://tailwindcss.com/)
+[![Express.js](https://img.shields.io/badge/Express-4.18.0-000000?style=for-the-badge\&logo=express\&logoColor=white)](https://expressjs.com/)
 
-[![React](https://img.shields.io/badge/React-19.0.0-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=20232A)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=for-the-badge&logo=vite&logoColor=white&labelColor=20232A)](https://vitejs.dev/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0.15-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white&labelColor=20232A)](https://tailwindcss.com/)
-[![Express.js](https://img.shields.io/badge/Express-4.18.0-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-
-
-
-[![GitHub stars](https://img.shields.io/github/stars/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/issues)
+</div>
 
 ---
 
-</div>
-
 ## ✨ Features
 
-- 🚀 **Fast Processing**: Optimized for performance
-- 📱 **Responsive Design**: Works on all devices
-- 🔒 **Secure Processing**: Your images stay private
-- 💡 **AI**: AI-powered Images
+* 🚀 **Fast AI Image Generation**
+* 📱 **Responsive & Modern UI**
+* 🔒 **Secure Processing**
+* 💡 **AI-Powered Transformations**
 
-
+---
 
 ## 🚀 Quick Start
 
-<div align="left">
+### **Prerequisites**
 
-### Prerequisites
-- Node.js (v18 or higher)
-- npm (v9 or higher)
-- Git
+* Node.js (v18+)
+* npm (v9+)
+* Git
 
-</div>
+### **1. Clone the Repository**
 
-### 1. Clone the Repository
 ```bash
-git clone https://github.com/singh04ayush/imagify.git
+git clone <your-repo-url>
 cd imagify
 ```
 
-### 2. Backend Setup
-```bash
-# Navigate to server directory
-cd server
+### **2. Backend Setup**
 
-# Install dependencies
+```bash
+cd server
 npm install
 
-# Create .env file in the server directory
 touch .env
+```
 
-# Add the following environment variables to .env:
+### **Add This Inside `.env`:**
+
+```
 PORT=5000
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret_key
 CLIPDROP_API=your_clipdrop_api_key
+```
 
-# Start the server
+### **Start Backend**
+
+```bash
 npm run server
 ```
 
-#### Backend Environment Variables Explanation
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `PORT` | Server port number | `5000` |
-| `MONGODB_URI` | MongoDB connection string | `mongodb+srv://username:password@cluster.mongodb.net/imagify` |
-| `JWT_SECRET` | Secret key for JWT authentication | `your-secret-key-here` |
-| `CLIPDROP_API` | API key for ClipDrop image generation | `your-clipdrop-api-key` |
+#### **Backend Environment Variables Explained**
 
-### 3. Frontend Setup
+| Variable       | Description                    |
+| -------------- | ------------------------------ |
+| `PORT`         | Server Port                    |
+| `MONGODB_URI`  | Your MongoDB Connection String |
+| `JWT_SECRET`   | Secret for JWT Authentication  |
+| `CLIPDROP_API` | ClipDrop AI API Key            |
+
+---
+
+### **3. Frontend Setup**
+
 ```bash
-# Open a new terminal
-# Navigate to client directory
-cd client
-
-# Install dependencies
+cd ../client
 npm install
 
-# If vite not installed
-npm install vite@latest
-
-# Create .env file in the client directory
 touch .env
+```
 
-# Add the following environment variable to .env:
+### **Add This Inside `client/.env`:**
+
+```
 VITE_BACKEND_URL=http://localhost:5000
+```
 
-# Start the development server
+### **Start Frontend**
+
+```bash
 npm run dev
 ```
 
-#### Frontend Environment Variables Explanation
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `VITE_BACKEND_URL` | Backend API URL | `http://localhost:5000` |
+#### **Frontend Environment Variable Explained**
 
-### 4. Access the Application
-- Frontend: `http://localhost:5173`
-- Backend API: `http://localhost:5000`
+| Variable           | Description             |
+| ------------------ | ----------------------- |
+| `VITE_BACKEND_URL` | URL of your Backend API |
 
-> **Important Notes**: 
-> - Never commit your `.env` files to version control
-> - Make sure to replace the example values with your actual configuration
-> - The CLIPDROP_API key can be obtained from [ClipDrop API](https://clipdrop.co/apis)
-> - Keep your JWT_SECRET secure and use a strong random string
+---
 
-<div align="center">
+## 🌐 Deployment
 
-### Development Scripts
+### **Live Links**
 
-| Command | Description |
-|---------|-------------|
-| `npm run server` | Starts backend |
-| `npm run dev` | Starts frontend |
+* **Frontend (Vercel):** [https://imagify-blue-psi.vercel.app](https://imagify-blue-psi.vercel.app)
+* **Backend (Render):** [https://imagify-ai4t.onrender.com](https://imagify-ai4t.onrender.com)
 
-### Environment Variables
+### **Frontend (Vercel)**
 
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `PORT` | Server port | 5000 |
-| `MONGODB_URI` | MongoDB connection string | - |
-| `JWT_SECRET` | JWT secret key | - |
+* Deploy `/client` folder
+* Build Command: `npm run build`
+* Output Directory: `dist`
+* Add env var `VITE_BACKEND_URL=<your-render-api-url>`
 
-</div>
+### **Backend (Render)**
 
+* Deploy `/server` folder
+* Build Command: `npm install`
+* Start Command: `npm start`
+* Add all backend `.env` variables
+
+---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Frontend
-![React](https://img.shields.io/badge/React-19.0.0-61DAFB?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0.15-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+### **Frontend**
 
+React • Vite • TailwindCSS • React Router • Axios
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-20.0.0-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-4.18.0-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-6.0.0-47A248?style=flat-square&logo=mongodb&logoColor=white)
+### **Backend**
 
-</div>
-
-## 🤝 Contributing
-
-<div align="center">
-
-We welcome contributions! Here's how you can help:
-
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
-
-</div>
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-<div align="center">
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-</div>
-
-## 🙏 Acknowledgment
-
-<div align="center">
-
-| Resource | Description |
-|----------|-------------|
-| [Heroicons](https://heroicons.com/) | Beautiful icons |
-| [TailwindCSS](https://tailwindcss.com/) | Utility-first CSS framework |
-| [React Community](https://reactjs.org/community) | Amazing React ecosystem |
+Node.js • Express.js • MongoDB • JWT • ClipDrop API
 
 </div>
 
 ---
 
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your branch (`git checkout -b feature/AmazingFeature`)
+3. Commit changes (`git commit -m 'Add AmazingFeature'`)
+4. Push (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+---
+
+## 📝 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+## 🙏 Acknowledgment
+
+* Heroicons
+* TailwindCSS
+* ClipDrop API
+* React Community
+
+---
+
 <div align="center">
 
-### Contributed with ❤️ by [singh04ayush] & [ phoenixdev100 ] 
-OCT 2025
+### Contributed with ❤️ by **Sarthak Gupta**
 
-[![GitHub Follow](https://img.shields.io/github/followers/singh04ayush?style=social)](https://github.com/singh04ayush)
-
-</div> 
+</div>
