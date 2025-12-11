@@ -1,201 +1,194 @@
-<div align="center">
+# ✨ Imagify — AI Image Generation & Transformations (Full-Stack MERN SaaS)
 
-<img src="client/public/favicon.svg" alt="Imagify Logo" width="180"/>
+A production-ready **full-stack MERN AI Image Transformation App** where users can generate AI-powered images, apply transformations, and enjoy a seamless, responsive experience.  
+Built using **React + Vite + Tailwind + Express + MongoDB**, powered by **ClipDrop AI** for magical image generation.
 
-# ✨ Imagify - AI Transforming Your Images Magically ✨
-
-> 🎨 Where Creativity Meet Technology
-
-[![React](https://img.shields.io/badge/React-19.0.0-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=20232A)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=for-the-badge&logo=vite&logoColor=white&labelColor=20232A)](https://vitejs.dev/)
-[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0.15-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white&labelColor=20232A)](https://tailwindcss.com/)
-[![Express.js](https://img.shields.io/badge/Express-4.18.0-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
-
-
-
-[![GitHub stars](https://img.shields.io/github/stars/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/singh04ayush/imagify?style=social)](https://github.com/singh04ayush/imagify/issues)
+* **Frontend (Vercel):** https://imagify-blue-psi.vercel.app  
+* **Backend (Render):** https://imagify-ai4t.onrender.com  
 
 ---
 
-</div>
+## 🚀 Features
 
-## ✨ Features
+* 🎨 **AI-based Image Generation & Transformation**  
+* ⚡ **Super-fast processing via ClipDrop API**  
+* 📱 **Responsive and modern UI with React + Tailwind**  
+* 🔐 **Secure backend with JWT authentication (optional)**  
+* 📤 Upload → Transform → Download in seconds  
+* 🗃️ Organized code structure for scalable development  
 
-- 🚀 **Fast Processing**: Optimized for performance
-- 📱 **Responsive Design**: Works on all devices
-- 🔒 **Secure Processing**: Your images stay private
-- 💡 **AI**: AI-powered Images
+---
+
+## 🛠️ Tech Stack
+
+### 🖥️ Frontend
+* ⚛ **React.js (Vite)**
+* 💨 **Tailwind CSS**
+* 🌐 React Router DOM
+* ⚙️ Axios
+
+### 🔧 Backend
+* **Node.js**
+* **Express.js**
+* **JWT Authentication (optional)**
+
+### 💾 Database
+* 🍃 **MongoDB + Mongoose**
+
+### ✨ AI & Image Processing
+* **ClipDrop API** (Magic Replace, Enhance, Upscale, and more)
+
+---
+
+## 🏗️ Architecture Overview
+
+```markdown
+Client (React + Vite + Tailwind)
+|
+| ---> API Requests (Axios)
+|
+Backend (Node + Express)
+|
+| ---> Image Processing Calls (ClipDrop API)
+| ---> JWT Auth (optional)
+|
+Database (MongoDB)
+```
+---
+## 📁 Folder Structure
+
+<details>
+<summary><strong>📦 Click to expand the full project structure</strong></summary>
+
+  
+    IMAGIFY/
+    │
+    ├── client/                     # Frontend (React + Vite)
+    │   ├── public/
+    │   ├── src/
+    │   │   ├── components/
+    │   │   ├── pages/
+    │   │   ├── context/
+    │   │   ├── utils/
+    │   │   └── App.jsx
+    │   └── vite.config.js
+    │
+    ├── server/                     # Backend (Node + Express)
+    │   ├── controllers/
+    │   ├── models/
+    │   ├── routes/
+    │   ├── middleware/
+    │   ├── utils/
+    │   └── server.js
+    │
+    └── README.md
 
 
+</details>
 
-## 🚀 Quick Start
+---
+## 📦 Installation & Setup
 
-<div align="left">
+### 1️⃣ Clone the repository
 
-### Prerequisites
-- Node.js (v18 or higher)
-- npm (v9 or higher)
-- Git
-
-</div>
-
-### 1. Clone the Repository
 ```bash
-git clone https://github.com/singh04ayush/imagify.git
-cd imagify
+git clone https://github.com/mrsarthakgupta/Imagify
+cd Imagify
 ```
 
-### 2. Backend Setup
+---
+
+## 🔧 Backend Setup
+
+### 2️⃣ Install backend dependencies
+
 ```bash
-# Navigate to server directory
 cd server
-
-# Install dependencies
 npm install
+```
 
-# Create .env file in the server directory
-touch .env
+### 3️⃣ Create a `.env` file in the `server` folder
 
-# Add the following environment variables to .env:
+```
 PORT=5000
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret_key
 CLIPDROP_API=your_clipdrop_api_key
+```
 
-# Start the server
+### 4️⃣ Start backend
+
+```bash
 npm run server
 ```
 
-#### Backend Environment Variables Explanation
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `PORT` | Server port number | `5000` |
-| `MONGODB_URI` | MongoDB connection string | `mongodb+srv://username:password@cluster.mongodb.net/imagify` |
-| `JWT_SECRET` | Secret key for JWT authentication | `your-secret-key-here` |
-| `CLIPDROP_API` | API key for ClipDrop image generation | `your-clipdrop-api-key` |
+---
 
-### 3. Frontend Setup
+## 🎨 Frontend Setup
+
+### 5️⃣ Install frontend dependencies
+
 ```bash
-# Open a new terminal
-# Navigate to client directory
-cd client
-
-# Install dependencies
+cd ../client
 npm install
-
-# If vite not installed
-npm install vite@latest
-
-# Create .env file in the client directory
-touch .env
-
-# Add the following environment variable to .env:
-VITE_BACKEND_URL=http://localhost:5000
-
-# Start the development server
-npm run dev
 ```
 
-#### Frontend Environment Variables Explanation
-| Variable | Description | Example |
-|----------|-------------|---------|
-| `VITE_BACKEND_URL` | Backend API URL | `http://localhost:5000` |
+### 6️⃣ Create `.env` file in `client`
 
-### 4. Access the Application
-- Frontend: `http://localhost:5173`
-- Backend API: `http://localhost:5000`
+```
+VITE_BACKEND_URL=http://localhost:5000
+```
+### 7️⃣ Start frontend
 
-> **Important Notes**: 
-> - Never commit your `.env` files to version control
-> - Make sure to replace the example values with your actual configuration
-> - The CLIPDROP_API key can be obtained from [ClipDrop API](https://clipdrop.co/apis)
-> - Keep your JWT_SECRET secure and use a strong random string
+```bash
+npm run dev
+```
+---
+## 🔌 API Endpoints
 
-<div align="center">
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| **POST** | `/api/auth/signup` | Register a new user (optional) |
+| **POST** | `/api/auth/login` | Log in user and return JWT token |
+| **POST** | `/api/generate` | Generate AI images using ClipDrop API |
+| **POST** | `/api/transform` | Apply AI transformations on uploaded images |
 
-### Development Scripts
+---
+## 🌐 Deployment Links
 
-| Command | Description |
-|---------|-------------|
-| `npm run server` | Starts backend |
-| `npm run dev` | Starts frontend |
-
-### Environment Variables
-
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `PORT` | Server port | 5000 |
-| `MONGODB_URI` | MongoDB connection string | - |
-| `JWT_SECRET` | JWT secret key | - |
-
-</div>
-
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Frontend
-![React](https://img.shields.io/badge/React-19.0.0-61DAFB?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.0.15-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-20.0.0-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-4.18.0-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-6.0.0-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-</div>
-
-## 🤝 Contributing
-
-<div align="center">
-
-We welcome contributions! Here's how you can help:
-
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
-
-</div>
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-<div align="center">
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-</div>
-
-## 🙏 Acknowledgment
-
-<div align="center">
-
-| Resource | Description |
-|----------|-------------|
-| [Heroicons](https://heroicons.com/) | Beautiful icons |
-| [TailwindCSS](https://tailwindcss.com/) | Utility-first CSS framework |
-| [React Community](https://reactjs.org/community) | Amazing React ecosystem |
-
-</div>
+* **Frontend (Vercel):** https://imagify-blue-psi.vercel.app
+* **Backend (Render):** https://imagify-ai4t.onrender.com
 
 ---
 
-<div align="center">
+## 🧠 What I Learned
 
-### Contributed with ❤️ by [singh04ayush] & [ phoenixdev100 ] 
-OCT 2025
+- How to integrate **ClipDrop AI APIs** for real-time image generation  
+- Handling image buffers, binary data, and API responses  
+- Structuring scalable MERN applications with clean folder architecture  
+- Deploying frontend on Vercel and backend on Render  
+- Managing environment variables and API keys securely  
+- Improving React UI/UX for image upload → transform → download  
+- Optimizing Node.js endpoints for fast AI processing  
 
-[![GitHub Follow](https://img.shields.io/github/followers/singh04ayush?style=social)](https://github.com/singh04ayush)
+---
 
-</div> 
+## 🗺️ Roadmap (Future Enhancements) 
+
+-  Multiple AI transformation tools (Upscale, Reimagine, Relight)   
+-  Admin panel for monitoring API usage  
+-  Dark mode UI  
+-  Performance upgrades for heavy AI tasks  
+
+---
+
+## 🎯 Summary
+
+This project demonstrates a real-world **SaaS-style MERN + AI application** with image generation, transformations, optimized backend processing, and modern UI — ideal for showcasing full-stack development and AI integration skills.
+
+---
+
+## ⭐ Author
+
+**Sarthak Gupta** — Full Stack Developer
+
